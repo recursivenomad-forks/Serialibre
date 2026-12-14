@@ -1,24 +1,24 @@
 {
    "updates":{
       "windows":{
-         "open-url":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.8",
-         "latest-version":"3.0.8",
-         "download-url":"https://github.com/recursivenomad-forks/Serialibre/releases/download/v3.0.8/Serial-Studio-3.0.8-Windows-x86_64.exe",
-         "changelog":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.8",
+         "open-url":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.9",
+         "latest-version":"3.0.9",
+         "download-url":"https://github.com/recursivenomad-forks/Serialibre/releases/download/v3.0.9/Serial-Studio-3.0.9-Windows-x86_64.exe",
+         "changelog":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.9",
          "mandatory":false
       },
       "osx":{
-         "open-url":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.8",
-         "latest-version":"3.0.8",
-         "download-url":"https://github.com/recursivenomad-forks/Serialibre/releases/download/v3.0.8/Serial-Studio-3.0.8-macOS-arm64.dmg",
-         "changelog":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.8",
+         "open-url":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.9",
+         "latest-version":"3.0.9",
+         "download-url":"https://github.com/recursivenomad-forks/Serialibre/releases/download/v3.0.9/Serial-Studio-3.0.9-macOS-arm64.dmg",
+         "changelog":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.9",
          "mandatory":false
       },
       "linux":{
-         "open-url":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.8",
-         "latest-version":"3.0.8",
-         "download-url":"https://github.com/recursivenomad-forks/Serialibre/releases/download/v3.0.8/Serial-Studio-3.0.8-Linux-x86_64.AppImage",
-         "changelog":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.8",
+         "open-url":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.9",
+         "latest-version":"3.0.9",
+         "download-url":"https://github.com/recursivenomad-forks/Serialibre/releases/download/v3.0.9/Serial-Studio-3.0.9-Linux-x86_64.AppImage",
+         "changelog":"https://github.com/recursivenomad-forks/Serialibre/releases/tag/v3.0.9",
          "mandatory":false
       }
    }

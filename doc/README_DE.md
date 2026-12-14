@@ -38,8 +38,8 @@ Für GNU/Linux-Benutzer gibt es mehrere Möglichkeiten, die Anwendung zu install
 Laden Sie die AppImage-Datei herunter und stellen Sie sicher, dass sie über die korrekten Ausführungsrechte verfügt, bevor Sie sie starten:
 
 ```bash
-chmod +x Serialibre-3.0.8-Linux-x86_64.AppImage
-./SerialStudio-3.0.8-Linux-x86_64.AppImage
+chmod +x Serialibre-3.0.9-Linux-x86_64.AppImage
+./SerialStudio-3.0.9-Linux-x86_64.AppImage
 ```
 
 *Hinweis:* Möglicherweise müssen Sie libfuse2 installieren, damit das AppImage funktioniert. Auf Debian-/Ubuntu-basierten Systemen können Sie dies folgendermaßen tun:
@@ -58,13 +58,13 @@ Sie können Serial Studio auch mit DEB- oder RPM-Paketen installieren, die sich 
 Für Debian-basierte Distributionen (z. B. Debian, Ubuntu, Linux Mint usw.):
 
 ```bash
-sudo dpkg -i Serialibre-3.0.8-Linux-x86_64.deb
+sudo dpkg -i Serialibre-3.0.9-Linux-x86_64.deb
 ```
 
 Für RPM-basierte Distributionen (z. B. Fedora, RHEL, OpenSUSE usw.):
 
 ```bash
-sudo rpm -i Serialibre-3.0.8-Linux-x86_64.rpm
+sudo rpm -i Serialibre-3.0.9-Linux-x86_64.rpm
 ```
 
 ## Entwicklung
